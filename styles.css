@@ -26,8 +26,12 @@ a:hover { text-decoration: underline; }
 .nav-inner { display: flex; align-items: center; gap: 32px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
 .logo img { height: 44px; width: auto; object-fit: contain; background: #fff; border-radius: 8px; padding: 4px 8px; }
-.logo-fallback { display: none; align-items: center; gap: 8px; }
 .logo-icon { font-size: 22px; }
+.logo-text { background: linear-gradient(135deg, var(--indigo), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 900; letter-spacing: -.5px; }
+
+/* Hero logo */
+.hero-logo-wrap { margin-bottom: 28px; }
+.hero-logo { height: 90px; width: auto; object-fit: contain; filter: drop-shadow(0 0 32px rgba(99,102,241,.5)); }
 .nav-links { display: flex; gap: 28px; margin-left: auto; }
 .nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; transition: color .2s; text-decoration: none; }
 .nav-links a:hover { color: var(--text); }
