@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Logisoftweb — Software a la medida</title>
+<meta name="description" content="Desarrollamos software a la medida, sistemas de gestión, tiendas online y aplicaciones web para empresas y emprendedores."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<!-- ── NAV ─────────────────────────────────────────────────────────────── -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#inicio" class="logo">
+      <img src="logo.png" alt="Logisoftweb" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <span class="logo-fallback">
+        <span class="logo-icon">⚡</span>
+        <span>Logisoftweb</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a href="#contacto" class="btn-nav">Hablemos</a>
+    <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios" onclick="toggleMenu()">Servicios</a>
+    <a href="#proyectos" onclick="toggleMenu()">Proyectos</a>
+    <a href="#proceso" onclick="toggleMenu()">Proceso</a>
+    <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+  </div>
+</nav>
+
+<!-- ── HERO ────────────────────────────────────────────────────────────── -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="hero-badge">✦ Software a la medida</div>
+    <h1 class="hero-title">Convertimos tus ideas<br/><span class="gradient-text">en software real</span></h1>
+    <p class="hero-sub">Desarrollamos sistemas de gestión, tiendas online, aplicaciones web y soluciones digitales personalizadas para empresas y emprendedores que quieren crecer.</p>
+    <div class="hero-actions">
+      <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+      <a href="#contacto" class="btn-ghost">Solicitar propuesta →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Proyectos entregados</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">100%</span><span class="stat-label">A la medida</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">5</span><span class="stat-label">Tecnologías dominadas</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICIOS ────────────────────────────────────────────────────────── -->
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Qué hacemos</div>
+      <h2 class="section-title">Soluciones digitales<br/>para cada necesidad</h2>
+      <p class="section-sub">Desde un sistema de gestión interno hasta una tienda online completa — construimos lo que tu negocio necesita.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card featured">
+        <div class="service-icon">🛒</div>
+        <h3>Sistemas POS & Ventas</h3>
+        <p>Punto de venta completo con inventario, facturación electrónica DIAN, reportes y múltiples roles de usuario.</p>
+        <ul class="service-list">
+          <li>Facturación electrónica DIAN</li>
+          <li>Control de inventario en tiempo real</li>
+          <li>Reportes y analítica de ventas</li>
+          <li>Múltiples métodos de pago</li>
+        </ul>
+        <span class="service-badge">⭐ Más solicitado</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>Sistemas de Gestión</h3>
+        <p>Aplicaciones web a medida para gestionar equipos, procesos, asistencia, horarios y más.</p>
+        <ul class="service-list">
+          <li>Control de personal y asistencia</li>
+          <li>Gestión de horarios y laboratorios</li>
+          <li>Dashboards en tiempo real</li>
+          <li>Roles y permisos granulares</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🗺️</div>
+        <h3>Aplicaciones Web Innovadoras</h3>
+        <p>Soluciones únicas como navegación indoor, bots de automatización y apps de entrenamiento deportivo.</p>
+        <ul class="service-list">
+          <li>Navegación indoor con QR</li>
+          <li>Automatización de procesos</li>
+          <li>Apps móvil-first</li>
+          <li>Algoritmos de optimización</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏃</div>
+        <h3>Plataformas Educativas & Deportivas</h3>
+        <p>Sistemas para entrenadores, monitores y docentes con seguimiento de progreso y planes personalizados.</p>
+        <ul class="service-list">
+          <li>Planes de entrenamiento adaptativos</li>
+          <li>Estadísticas de rendimiento</li>
+          <li>Seguimiento de estudiantes</li>
+          <li>Categorías Running & Trail</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROYECTOS ───────────────────────────────────────────────────────── -->
+<section class="section section-dark" id="proyectos">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Portafolio</div>
+      <h2 class="section-title">Proyectos que hemos<br/>construido</h2>
+      <p class="section-sub">Cada proyecto es único, desarrollado con tecnología moderna y enfocado en resolver problemas reales.</p>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Tienda POS -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">
+          <span class="project-emoji">🛒</span>
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Sistema POS — Tienda</h3>
+          <p>Punto de venta completo con múltiples roles (admin, cajero, vendedor, inventario, contador), facturación electrónica DIAN, cierre de caja X/Z, secciones de acceso rápido, imágenes de productos y modo oscuro/claro.</p>
+          <div class="project-features">
+            <span>✓ Facturación DIAN</span>
+            <span>✓ Cierre de caja Z</span>
+            <span>✓ 5 roles de usuario</span>
+            <span>✓ Secciones POS</span>
+            <span>✓ Tema oscuro/claro</span>
+            <span>✓ Modo offline</span>
+          </div>
+          <div class="project-stack">React · Vite · Tailwind · Node.js · Express · PostgreSQL</div>
+        </div>
+      </div>
+
+      <!-- Running -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#10b981,#0d9488)">
+          <span class="project-emoji">🏃</span>
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Running Training Manager</h3>
+          <p>Plataforma de gestión de entrenamiento para corredores con planes adaptativos para Running y Trail Running, estadísticas estilo Polar Flow (TSS/CTL/ATL/TSB), seguimiento de estudiantes y adaptación por fatiga.</p>
+          <div class="project-features">
+            <span>✓ Planes Running & Trail</span>
+            <span>✓ Stats estilo Polar</span>
+            <span>✓ Adaptación por fatiga</span>
+            <span>✓ 3 roles de usuario</span>
+          </div>
+          <div class="project-stack">React · Vite · Tailwind · Node.js · Express · PostgreSQL</div>
+        </div>
+      </div>
+
+      <!-- Orientacion Indoor -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
+          <span class="project-emoji">🗺️</span>
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Konva.js</span><span class="tag">Dijkstra</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Orientación Indoor — Navegación en Supermercados</h3>
+          <p>Sistema multitenant de navegación indoor para supermercados. El admin dibuja el mapa con GPS + canvas, asigna productos a nodos y genera un QR. El cliente escanea y encuentra cualquier producto con ruta calculada por Dijkstra.</p>
+          <div class="project-features">
+            <span>✓ Editor de mapa GPS + Canvas</span>
+            <span>✓ Algoritmo Dijkstra</span>
+            <span>✓ QR por supermercado</span>
+            <span>✓ App cliente mobile-first</span>
+          </div>
+          <div class="project-stack">React · Konva.js · Node.js · PostgreSQL · Dijkstra</div>
+        </div>
+      </div>
+
+      <!-- Monitores -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#3b82f6,#6366f1)">
+          <span class="project-emoji">🖥️</span>
+          <div class="project-tags"><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Control de Monitores — Laboratorios</h3>
+          <p>Sistema de gestión para laboratorios de informática universitarios. Control de asistencia de monitores, registro de ingresos de estudiantes, horarios de laboratorio, ajuste manual de horas y estadísticas en tiempo real.</p>
+          <div class="project-features">
+            <span>✓ Control de asistencia</span>
+            <span>✓ Horarios de laboratorio</span>
+            <span>✓ Registro de ingresos</span>
+            <span>✓ Hora Colombia (API)</span>
+          </div>
+          <div class="project-stack">Node.js · Express · SQL.js · HTML · CSS · JavaScript</div>
+        </div>
+      </div>
+
+      <!-- Botscore -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">
+          <span class="project-emoji">🤖</span>
+          <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Puppeteer</span><span class="tag">Bot</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Botscore — Automatización Deportiva</h3>
+          <p>Bot de automatización para plataformas de apuestas deportivas con scraping stealth, motor de decisiones, gestión de riesgo, dashboard en tiempo real y WebSocket para actualizaciones en vivo.</p>
+          <div class="project-features">
+            <span>✓ Scraping stealth</span>
+            <span>✓ Motor de riesgo</span>
+            <span>✓ Dashboard en tiempo real</span>
+            <span>✓ WebSocket</span>
+          </div>
+          <div class="project-stack">Node.js · Puppeteer · SQLite · WebSocket · Express</div>
+        </div>
+      </div>
+
+      <!-- Domiciliaria -->
+      <div class="project-card">
+        <div class="project-header" style="background:linear-gradient(135deg,#10b981,#3b82f6)">
+          <span class="project-emoji">🏥</span>
+          <div class="project-tags"><span class="tag">Web App</span><span class="tag">Gestión</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Sistema Domiciliaria</h3>
+          <p>Aplicación web para gestión de servicios de salud domiciliaria. Control de pacientes, visitas, personal médico y seguimiento de tratamientos.</p>
+          <div class="project-features">
+            <span>✓ Gestión de pacientes</span>
+            <span>✓ Control de visitas</span>
+            <span>✓ Seguimiento médico</span>
+          </div>
+          <div class="project-stack">Node.js · Express · PostgreSQL · React</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── STACK ────────────────────────────────────────────────────────────── -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Tecnología</div>
+      <h2 class="section-title">Stack que usamos</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-item"><span class="stack-icon">⚛️</span><span>React</span></div>
+      <div class="stack-item"><span class="stack-icon">⚡</span><span>Vite</span></div>
+      <div class="stack-item"><span class="stack-icon">🎨</span><span>Tailwind CSS</span></div>
+      <div class="stack-item"><span class="stack-icon">🟢</span><span>Node.js</span></div>
+      <div class="stack-item"><span class="stack-icon">🚂</span><span>Express</span></div>
+      <div class="stack-item"><span class="stack-icon">🐘</span><span>PostgreSQL</span></div>
+      <div class="stack-item"><span class="stack-icon">🗃️</span><span>SQLite</span></div>
+      <div class="stack-item"><span class="stack-icon">🔐</span><span>JWT Auth</span></div>
+      <div class="stack-item"><span class="stack-icon">🐳</span><span>Docker</span></div>
+      <div class="stack-item"><span class="stack-icon">🚀</span><span>Railway</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESO ───────────────────────────────────────────────────────────── -->
+<section class="section section-dark" id="proceso">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Cómo trabajamos</div>
+      <h2 class="section-title">Un proceso claro<br/>de principio a fin</h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3>Diagnóstico</h3>
+        <p>Analizamos tu negocio, tus procesos actuales y lo que necesitas automatizar o digitalizar.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3>Propuesta</h3>
+        <p>Te presentamos una solución a la medida con arquitectura, tiempos y costos claros.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3>Desarrollo</h3>
+        <p>Construimos tu proyecto con código limpio, seguro y escalable. Ves el avance en tiempo real.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3>Entrega & Soporte</h3>
+        <p>Desplegamos, capacitamos a tu equipo y te acompañamos con soporte y mejoras continuas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACTO ──────────────────────────────────────────────────────────── -->
+<section class="section" id="contacto">
+  <div class="container">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="section-tag">Contacto</div>
+        <h2 class="section-title">¿Listo para tu<br/>próximo proyecto?</h2>
+        <p style="color:var(--muted);margin-bottom:32px">Cuéntanos tu idea y te respondemos en menos de 24 horas con una propuesta sin compromiso.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:contacto@logisoftweb.com">contacto@logisoftweb.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💬</span>
+            <div>
+              <p class="contact-label">WhatsApp</p>
+              <a href="https://wa.me/573000000000" target="_blank">Escríbenos directo</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🌐</span>
+            <div>
+              <p class="contact-label">Web</p>
+              <a href="https://logisoftweb.com">logisoftweb.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="sendForm(event)">
+        <div class="form-group">
+          <label>Nombre</label>
+          <input type="text" placeholder="Tu nombre" required/>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="tu@email.com" required/>
+        </div>
+        <div class="form-group">
+          <label>Tipo de proyecto</label>
+          <select>
+            <option>Sistema de gestión</option>
+            <option>Punto de venta (POS)</option>
+            <option>Tienda online</option>
+            <option>Aplicación web a medida</option>
+            <option>Automatización / Bot</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Cuéntanos tu idea</label>
+          <textarea rows="4" placeholder="Describe brevemente lo que necesitas..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Enviar mensaje →</button>
+        <p class="form-note">Te respondemos en menos de 24 horas.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-icon">⚡</span>
+      <span class="footer-name">Logisoftweb</span>
+    </div>
+    <p class="footer-copy">© 2025 Logisoftweb · Software a la medida · Todos los derechos reservados</p>
+    <div class="footer-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  function sendForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    btn.textContent = '✓ Mensaje enviado';
+    btn.style.background = '#10b981';
+    setTimeout(() => { btn.textContent = 'Enviar mensaje →'; btn.style.background = ''; e.target.reset(); }, 3000);
+  }
+
+  // Intersection observer for animations
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.project-card, .service-card, .process-step, .stack-item').forEach(el => {
+    el.classList.add('fade-in');
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
