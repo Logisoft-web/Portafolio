@@ -404,7 +404,7 @@
     document.getElementById('mobileMenu').classList.toggle('open');
   }
 
-  function sendForm(e) {
+  async function sendForm(e) {
     e.preventDefault();
     const btn = e.target.querySelector('button[type=submit]');
     const data = {
@@ -413,11 +413,38 @@
       tipo:   e.target.querySelector('#f-tipo').value,
       idea:   e.target.querySelector('#f-idea').value,
     };
-    // TODO: conectar con backend o servicio de correo (ej. EmailJS, Formspree, endpoint propio)
-    console.log('Formulario enviado:', data);
-    btn.textContent = '✓ Mensaje enviado';
-    btn.style.background = '#10b981';
-    setTimeout(() => { btn.textContent = 'Enviar mensaje →'; btn.style.background = ''; e.target.reset(); }, 3000);
+
+    btn.textContent = 'Enviando...';
+    btn.disabled = true;
+
+    try {
+      const res = await fetch('/contacto', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (res.ok) {
+        btn.textContent = '✓ Mensaje enviado';
+        btn.style.background = '#10b981';
+        setTimeout(() => {
+          btn.textContent = 'Enviar mensaje →';
+          btn.style.background = '';
+          btn.disabled = false;
+          e.target.reset();
+        }, 3000);
+      } else {
+        throw new Error('Error del servidor');
+      }
+    } catch {
+      btn.textContent = '✗ Error al enviar';
+      btn.style.background = '#ef4444';
+      setTimeout(() => {
+        btn.textContent = 'Enviar mensaje →';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+    }
   }
 
   // Intersection observer for animations
