@@ -504,21 +504,25 @@
     btn.disabled = true;
 
     try {
-      const res = await fetch('https://formspree.io/f/meepekkz', {
+      const formData = new FormData();
+      formData.append('access_key', 'be8fecc1-3bb2-4612-817c-fd569b50c62f');
+      formData.append('subject',    `Nuevo proyecto: ${data.tipo}`);
+      formData.append('from_name',  data.nombre);
+      formData.append('replyto',    data.email);
+      formData.append('nombre',     data.nombre);
+      formData.append('email',      data.email);
+      formData.append('telefono',   data.telefono || 'No indicado');
+      formData.append('tipo',       data.tipo);
+      formData.append('idea',       data.idea);
+
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          nombre:   data.nombre,
-          email:    data.email,
-          telefono: data.telefono || 'No indicado',
-          tipo:     data.tipo,
-          idea:     data.idea,
-          _replyto: data.email,
-          _subject: `Nuevo proyecto: ${data.tipo}`,
-        }),
+        body: formData
       });
 
-      if (res.ok) {
+      const result = await res.json();
+
+      if (res.ok && result.success) {
         btn.textContent = '✓ Mensaje enviado';
         btn.style.background = '#10b981';
         setTimeout(() => {
@@ -528,7 +532,7 @@
           e.target.reset();
         }, 3000);
       } else {
-        throw new Error('Error del servidor');
+        throw new Error(result.message || 'Error del servidor');
       }
     } catch {
       btn.textContent = '✗ Error al enviar';
