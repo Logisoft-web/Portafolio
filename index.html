@@ -326,7 +326,7 @@
         <p class="form-note">Te respondemos en menos de 24 horas.</p>
         <p class="form-privacy">
           Toda la información compartida está protegida por nuestra
-          <a href="#politica-privacidad" class="privacy-link">Cláusula de Confidencialidad</a>.
+          <a href="#" class="privacy-link" onclick="openModal(event)">Cláusula de Confidencialidad</a>.
           Al enviar aceptas el tratamiento de tus datos conforme a dicha política.
         </p>
       </form>
@@ -334,39 +334,52 @@
   </div>
 </section>
 
-<!-- ── POLÍTICA DE PRIVACIDAD ────────────────────────────────────────────── -->
-<section class="section section-dark" id="politica-privacidad">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-tag">Legal</div>
-      <h2 class="section-title">Cláusula de Confidencialidad<br/>y Protección de Datos</h2>
+<!-- ── MODAL PRIVACIDAD ──────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="modalPrivacidad" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-header-top">
+        <span class="modal-tag">🔒 Legal</span>
+        <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">✕</button>
+      </div>
+      <h2 id="modalTitle" class="modal-title">Cláusula de Confidencialidad<br/><span class="gradient-text">y Protección de Datos</span></h2>
+      <p class="modal-subtitle">Tu información y tus ideas están protegidas desde el primer contacto.</p>
     </div>
-    <div class="privacy-content">
-      <div class="privacy-block">
-        <h3>1. Compromiso de Confidencialidad</h3>
-        <p>LogiSoft-Web se compromete a mantener la más estricta reserva sobre toda la información, ideas de negocio, bases de datos, procesos operativos y estrategias comerciales que el Cliente proporcione a través del formulario de contacto o durante las fases de diagnóstico y desarrollo del proyecto.</p>
+    <div class="modal-body">
+      <div class="modal-item">
+        <div class="modal-item-icon">🤝</div>
+        <div>
+          <h3>Compromiso de Confidencialidad</h3>
+          <p>LogiSoft-Web mantiene estricta reserva sobre toda la información, ideas de negocio, bases de datos, procesos operativos y estrategias comerciales que el Cliente proporcione, tanto en el formulario como durante el desarrollo del proyecto.</p>
+        </div>
       </div>
-      <div class="privacy-block">
-        <h3>2. Uso de la Información</h3>
-        <p>La información suministrada por el Cliente será utilizada exclusivamente para:</p>
-        <ul>
-          <li>Realizar el diagnóstico técnico y la valoración del software a medida solicitado.</li>
-          <li>Desarrollar, probar y desplegar la solución tecnológica contratada.</li>
-          <li>Garantizar el soporte técnico y mantenimiento posterior a la entrega.</li>
-        </ul>
+      <div class="modal-item">
+        <div class="modal-item-icon">🎯</div>
+        <div>
+          <h3>Uso de la Información</h3>
+          <p>La información se usa exclusivamente para el diagnóstico técnico, desarrollo de la solución contratada y soporte posterior. Nunca para fines comerciales propios ni compartida con terceros.</p>
+        </div>
       </div>
-      <div class="privacy-block">
-        <h3>3. Propiedad del Código y Datos</h3>
-        <p><strong>Datos del Cliente:</strong> El Cliente es el único propietario de la información cargada en el sistema (registros de ventas, datos de usuarios, planes de entrenamiento, etc.). LogiSoft-Web no utilizará esta información para fines distintos al servicio técnico contratado.</p>
-        <p style="margin-top:12px"><strong>Entregables:</strong> Una vez finalizado y liquidado el proyecto, el Cliente recibirá los derechos de uso sobre el software final. El código base y las librerías propias de LogiSoft-Web seguirán bajo la propiedad intelectual del desarrollador, salvo acuerdo en contrario.</p>
+      <div class="modal-item">
+        <div class="modal-item-icon">⚖️</div>
+        <div>
+          <h3>Propiedad del Código y Datos</h3>
+          <p>El Cliente es dueño de sus datos (ventas, usuarios, registros). Al finalizar el proyecto recibe los derechos de uso del software. El código base de LogiSoft-Web permanece bajo propiedad intelectual del desarrollador, salvo acuerdo en contrario.</p>
+        </div>
       </div>
-      <div class="privacy-block">
-        <h3>4. Seguridad Técnica</h3>
-        <p>LogiSoft-Web implementa medidas de protección como hashing de contraseñas, autenticación mediante JWT y contenedores aislados (Docker) para asegurar que la información del Cliente no sea vulnerable a accesos no autorizados.</p>
+      <div class="modal-item">
+        <div class="modal-item-icon">🛡️</div>
+        <div>
+          <h3>Seguridad Técnica</h3>
+          <p>Implementamos hashing de contraseñas, autenticación JWT y contenedores Docker aislados para garantizar que la información del Cliente no sea vulnerable a accesos no autorizados.</p>
+        </div>
       </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-primary" onclick="closeModal()">Entendido →</button>
     </div>
   </div>
-</section>
+</div>
 
 <!-- ── FOOTER ────────────────────────────────────────────────────────────── -->
 <footer class="footer">
@@ -380,7 +393,7 @@
       <a href="#servicios">Servicios</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
-      <a href="#politica-privacidad">Privacidad</a>
+      <a href="#" onclick="openModal(event)">Privacidad</a>
     </div>
   </div>
 </footer>
@@ -403,6 +416,25 @@
   function toggleMenu() {
     document.getElementById('mobileMenu').classList.toggle('open');
   }
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    document.getElementById('modalPrivacidad').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('modalPrivacidad').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Cerrar al hacer clic fuera del modal
+  document.getElementById('modalPrivacidad').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  // Cerrar con Escape
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
   async function sendForm(e) {
     e.preventDefault();
