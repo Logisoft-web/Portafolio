@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>LogiSoft-Web — Software a la medida</title>
-<meta name="description" content="Desarrollamos software a la medida, sistemas de gestión, tiendas online y aplicaciones web para empresas y emprendedores."/>
+<title>LogiSoft-Web — Aplicaciones web que escalan tu negocio</title>
+<meta name="description" content="Creamos aplicaciones web de alto rendimiento con Node.js, React y PostgreSQL. Sistemas POS, gestión, tiendas online y soluciones a la medida."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="styles.css"/>
@@ -24,6 +24,7 @@
       <a href="#proceso">Proceso</a>
       <a href="#contacto">Contacto</a>
     </div>
+    <button class="theme-toggle" id="themeToggle" title="Cambiar tema" aria-label="Cambiar tema claro/oscuro">🌙</button>
     <a href="#contacto" class="btn-nav">Hablemos</a>
     <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">☰</button>
   </div>
@@ -41,14 +42,14 @@
   <div class="hero-bg"></div>
   <div class="container hero-content">
     <div class="hero-logo-wrap">
-      <img src="logo.png" alt="LogiSoft-Web" class="hero-logo"/>
+      <img src="logo.png" alt="LogiSoft-Web" class="hero-logo" loading="eager"/>
     </div>
-    <div class="hero-badge">✦ Software a la medida</div>
-    <h1 class="hero-title">Convertimos tus ideas<br/><span class="gradient-text">en software real</span></h1>
-    <p class="hero-sub">Desarrollamos sistemas de gestión, tiendas online, aplicaciones web y soluciones digitales personalizadas para empresas y emprendedores que quieren crecer.</p>
+    <div class="hero-badge">✦ Node.js · React · PostgreSQL</div>
+    <h1 class="hero-title">Creamos aplicaciones web<br/><span class="gradient-text">que escalan tu negocio</span></h1>
+    <p class="hero-sub">Software de alto rendimiento a la medida — sistemas POS, plataformas de gestión, tiendas online y soluciones digitales para empresas que quieren crecer sin límites.</p>
     <div class="hero-actions">
       <a href="#proyectos" class="btn-primary">Ver proyectos</a>
-      <a href="#contacto" class="btn-ghost">Solicitar propuesta →</a>
+      <a href="#contacto" class="btn-ghost">Cotiza tu proyecto en 5 min →</a>
     </div>
     <div class="hero-stats">
       <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Proyectos entregados</span></div>
@@ -217,18 +218,49 @@
     <div class="section-header">
       <div class="section-tag">Tecnología</div>
       <h2 class="section-title">Stack que usamos</h2>
+      <p class="section-sub">Tecnologías modernas, probadas en producción y reconocidas por la industria.</p>
     </div>
     <div class="stack-grid">
-      <div class="stack-item"><span class="stack-icon">⚛️</span><span>React</span></div>
-      <div class="stack-item"><span class="stack-icon">⚡</span><span>Vite</span></div>
-      <div class="stack-item"><span class="stack-icon">🎨</span><span>Tailwind CSS</span></div>
-      <div class="stack-item"><span class="stack-icon">🟢</span><span>Node.js</span></div>
-      <div class="stack-item"><span class="stack-icon">🚂</span><span>Express</span></div>
-      <div class="stack-item"><span class="stack-icon">🐘</span><span>PostgreSQL</span></div>
-      <div class="stack-item"><span class="stack-icon">🗃️</span><span>SQLite</span></div>
-      <div class="stack-item"><span class="stack-icon">🔐</span><span>JWT Auth</span></div>
-      <div class="stack-item"><span class="stack-icon">🐳</span><span>Docker</span></div>
-      <div class="stack-item"><span class="stack-icon">☁️</span><span>Oracle Cloud</span></div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy" width="40" height="40"/>
+        <span>React</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" loading="lazy" width="40" height="40"/>
+        <span>Vite</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" loading="lazy" width="40" height="40"/>
+        <span>Tailwind CSS</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" width="40" height="40"/>
+        <span>Node.js</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" loading="lazy" width="40" height="40" class="stack-img-invert"/>
+        <span>Express</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy" width="40" height="40"/>
+        <span>PostgreSQL</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" loading="lazy" width="40" height="40"/>
+        <span>SQLite</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" loading="lazy" width="40" height="40"/>
+        <span>Docker</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx" loading="lazy" width="40" height="40"/>
+        <span>Nginx</span>
+      </div>
+      <div class="stack-item">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Oracle Cloud" loading="lazy" width="40" height="40"/>
+        <span>Oracle Cloud</span>
+      </div>
     </div>
   </div>
 </section>
@@ -385,6 +417,22 @@
   </div>
 </div>
 
+<!-- ── CTA BANNER ─────────────────────────────────────────────────────── -->
+<section class="section cta-banner">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-text">
+        <h2>¿Tu negocio necesita un sistema a la medida?</h2>
+        <p>Cuéntanos tu idea y en menos de 24 horas tienes una propuesta técnica sin compromiso.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#contacto" class="btn-primary">Solicita una auditoría gratuita</a>
+        <a href="https://wa.me/573123287441" target="_blank" rel="noopener" class="btn-ghost">💬 WhatsApp directo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ── FOOTER ────────────────────────────────────────────────────────────── -->
 <footer class="footer">
   <div class="container footer-inner">
@@ -406,6 +454,16 @@
   // Nav scroll effect
   window.addEventListener('scroll', () => {
     document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Dark / Light mode toggle
+  const themeBtn = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'light') { document.body.classList.add('light'); themeBtn.textContent = '☀️'; }
+  themeBtn.addEventListener('click', () => {
+    const isLight = document.body.classList.toggle('light');
+    themeBtn.textContent = isLight ? '☀️' : '🌙';
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
   });
 
   // Smooth scroll — ignora hrefs que sean solo "#"
