@@ -307,6 +307,10 @@
           <input id="f-email" type="email" placeholder="tu@email.com" required/>
         </div>
         <div class="form-group">
+          <label for="f-telefono">Teléfono / WhatsApp</label>
+          <input id="f-telefono" type="tel" placeholder="+57 300 000 0000"/>
+        </div>
+        <div class="form-group">
           <label for="f-tipo">Tipo de proyecto</label>
           <select id="f-tipo">
             <option>Sistema de gestión</option>
@@ -404,11 +408,13 @@
     document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
   });
 
-  // Smooth scroll (excluye el logo-icon que no debe navegar)
+  // Smooth scroll — ignora hrefs que sean solo "#"
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      if (href === '#') return; // no hacer nada si es solo #
       e.preventDefault();
-      const target = document.querySelector(a.getAttribute('href'));
+      const target = document.querySelector(href);
       if (target) target.scrollIntoView({ behavior: 'smooth' });
     });
   });
@@ -440,10 +446,11 @@
     e.preventDefault();
     const btn = e.target.querySelector('button[type=submit]');
     const data = {
-      nombre: e.target.querySelector('#f-nombre').value,
-      email:  e.target.querySelector('#f-email').value,
-      tipo:   e.target.querySelector('#f-tipo').value,
-      idea:   e.target.querySelector('#f-idea').value,
+      nombre:   e.target.querySelector('#f-nombre').value,
+      email:    e.target.querySelector('#f-email').value,
+      telefono: e.target.querySelector('#f-telefono').value,
+      tipo:     e.target.querySelector('#f-tipo').value,
+      idea:     e.target.querySelector('#f-idea').value,
     };
 
     btn.textContent = 'Enviando...';
@@ -454,10 +461,11 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
-          nombre: data.nombre,
-          email:  data.email,
-          tipo:   data.tipo,
-          idea:   data.idea,
+          nombre:   data.nombre,
+          email:    data.email,
+          telefono: data.telefono || 'No indicado',
+          tipo:     data.tipo,
+          idea:     data.idea,
           _replyto: data.email,
           _subject: `Nuevo proyecto: ${data.tipo}`,
         }),
