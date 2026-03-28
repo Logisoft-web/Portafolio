@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Logisoftweb — Software a la medida</title>
+<title>LogiSoft-Web — Software a la medida</title>
 <meta name="description" content="Desarrollamos software a la medida, sistemas de gestión, tiendas online y aplicaciones web para empresas y emprendedores."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
@@ -14,8 +14,8 @@
 <nav class="nav" id="nav">
   <div class="container nav-inner">
     <a href="#inicio" class="logo">
-      <span class="logo-icon">⚡</span>
-      <span class="logo-text">Logisoftweb</span>
+      <span class="logo-icon" aria-hidden="true">⚡</span>
+      <span class="logo-text">LogiSoft-Web</span>
     </a>
     <div class="nav-links">
       <a href="#servicios">Servicios</a>
@@ -39,7 +39,7 @@
   <div class="hero-bg"></div>
   <div class="container hero-content">
     <div class="hero-logo-wrap">
-      <img src="logo.png" alt="Logisoftweb" class="hero-logo"/>
+      <img src="logo.png" alt="LogiSoft-Web" class="hero-logo"/>
     </div>
     <div class="hero-badge">✦ Software a la medida</div>
     <h1 class="hero-title">Convertimos tus ideas<br/><span class="gradient-text">en software real</span></h1>
@@ -70,9 +70,9 @@
       <div class="service-card featured">
         <div class="service-icon">🛒</div>
         <h3>Sistemas POS & Ventas</h3>
-        <p>Punto de venta completo con inventario, facturación electrónica DIAN, reportes y múltiples roles de usuario.</p>
+        <p>Punto de venta completo con inventario, reportes y múltiples roles de usuario. Preparado para integrarse con proveedores certificados de facturación electrónica DIAN.</p>
         <ul class="service-list">
-          <li>Facturación electrónica DIAN</li>
+          <li>Integración con certificador DIAN (tercero)</li>
           <li>Control de inventario en tiempo real</li>
           <li>Reportes y analítica de ventas</li>
           <li>Múltiples métodos de pago</li>
@@ -93,7 +93,7 @@
       <div class="service-card">
         <div class="service-icon">🗺️</div>
         <h3>Aplicaciones Web Innovadoras</h3>
-        <p>Soluciones únicas como navegación indoor, bots de automatización y apps de entrenamiento deportivo.</p>
+        <p>Soluciones únicas como navegación indoor, automatización de procesos y apps de entrenamiento deportivo.</p>
         <ul class="service-list">
           <li>Navegación indoor con QR</li>
           <li>Automatización de procesos</li>
@@ -134,9 +134,9 @@
         </div>
         <div class="project-body">
           <h3>Sistema POS — Tienda</h3>
-          <p>Punto de venta completo con múltiples roles (admin, cajero, vendedor, inventario, contador), facturación electrónica DIAN, cierre de caja X/Z, secciones de acceso rápido, imágenes de productos y modo oscuro/claro.</p>
+          <p>Punto de venta completo con múltiples roles (admin, cajero, vendedor, inventario, contador), cierre de caja X/Z, secciones de acceso rápido, imágenes de productos y modo oscuro/claro. Preparado para conectarse con un proveedor certificado DIAN para facturación electrónica.</p>
           <div class="project-features">
-            <span>✓ Facturación DIAN</span>
+            <span>✓ Listo para certificador DIAN</span>
             <span>✓ Cierre de caja Z</span>
             <span>✓ 5 roles de usuario</span>
             <span>✓ Secciones POS</span>
@@ -151,18 +151,19 @@
       <div class="project-card">
         <div class="project-header" style="background:linear-gradient(135deg,#10b981,#0d9488)">
           <span class="project-emoji">🏃</span>
-          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Strava API</span></div>
         </div>
         <div class="project-body">
           <h3>Running Training Manager</h3>
-          <p>Plataforma de gestión de entrenamiento para corredores con planes adaptativos para Running y Trail Running, estadísticas estilo Polar Flow (TSS/CTL/ATL/TSB), seguimiento de estudiantes y adaptación por fatiga.</p>
+          <p>Plataforma de gestión de entrenamiento para corredores con integración a Strava para importar actividades automáticamente. Planes adaptativos para Running y Trail Running, estadísticas estilo Polar Flow (TSS/CTL/ATL/TSB), seguimiento de atletas y adaptación por fatiga.</p>
           <div class="project-features">
+            <span>✓ Integración Strava</span>
             <span>✓ Planes Running & Trail</span>
             <span>✓ Stats estilo Polar</span>
             <span>✓ Adaptación por fatiga</span>
             <span>✓ 3 roles de usuario</span>
           </div>
-          <div class="project-stack">React · Vite · Tailwind · Node.js · Express · PostgreSQL</div>
+          <div class="project-stack">React · Vite · Tailwind · Node.js · Express · PostgreSQL · Strava API</div>
         </div>
       </div>
 
@@ -193,51 +194,14 @@
         </div>
         <div class="project-body">
           <h3>Control de Monitores — Laboratorios</h3>
-          <p>Sistema de gestión para laboratorios de informática universitarios. Control de asistencia de monitores, registro de ingresos de estudiantes, horarios de laboratorio, ajuste manual de horas y estadísticas en tiempo real.</p>
+          <p>Sistema de gestión para laboratorios de informática universitarios. Control de asistencia de monitores, registro de ingresos, horarios de laboratorio, ajuste manual de horas y estadísticas en tiempo real.</p>
           <div class="project-features">
             <span>✓ Control de asistencia</span>
             <span>✓ Horarios de laboratorio</span>
             <span>✓ Registro de ingresos</span>
             <span>✓ Hora Colombia (API)</span>
           </div>
-          <div class="project-stack">Node.js · Express · SQL.js · HTML · CSS · JavaScript</div>
-        </div>
-      </div>
-
-      <!-- Botscore -->
-      <div class="project-card">
-        <div class="project-header" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">
-          <span class="project-emoji">🤖</span>
-          <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Puppeteer</span><span class="tag">Bot</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Botscore — Automatización Deportiva</h3>
-          <p>Bot de automatización para plataformas de apuestas deportivas con scraping stealth, motor de decisiones, gestión de riesgo, dashboard en tiempo real y WebSocket para actualizaciones en vivo.</p>
-          <div class="project-features">
-            <span>✓ Scraping stealth</span>
-            <span>✓ Motor de riesgo</span>
-            <span>✓ Dashboard en tiempo real</span>
-            <span>✓ WebSocket</span>
-          </div>
-          <div class="project-stack">Node.js · Puppeteer · SQLite · WebSocket · Express</div>
-        </div>
-      </div>
-
-      <!-- Domiciliaria -->
-      <div class="project-card">
-        <div class="project-header" style="background:linear-gradient(135deg,#10b981,#3b82f6)">
-          <span class="project-emoji">🏥</span>
-          <div class="project-tags"><span class="tag">Web App</span><span class="tag">Gestión</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Sistema Domiciliaria</h3>
-          <p>Aplicación web para gestión de servicios de salud domiciliaria. Control de pacientes, visitas, personal médico y seguimiento de tratamientos.</p>
-          <div class="project-features">
-            <span>✓ Gestión de pacientes</span>
-            <span>✓ Control de visitas</span>
-            <span>✓ Seguimiento médico</span>
-          </div>
-          <div class="project-stack">Node.js · Express · PostgreSQL · React</div>
+          <div class="project-stack">Node.js · Express · SQLite · HTML · CSS · JavaScript</div>
         </div>
       </div>
 
@@ -262,7 +226,7 @@
       <div class="stack-item"><span class="stack-icon">🗃️</span><span>SQLite</span></div>
       <div class="stack-item"><span class="stack-icon">🔐</span><span>JWT Auth</span></div>
       <div class="stack-item"><span class="stack-icon">🐳</span><span>Docker</span></div>
-      <div class="stack-item"><span class="stack-icon">🚀</span><span>Railway</span></div>
+      <div class="stack-item"><span class="stack-icon">☁️</span><span>Oracle Cloud</span></div>
     </div>
   </div>
 </section>
@@ -312,37 +276,37 @@
             <span class="contact-icon">📧</span>
             <div>
               <p class="contact-label">Email</p>
-              <a href="mailto:contacto@logisoftweb.com">contacto@logisoftweb.com</a>
+              <a href="mailto:contacto@logisoft-web.com">contacto@logisoft-web.com</a>
             </div>
           </div>
           <div class="contact-item">
             <span class="contact-icon">💬</span>
             <div>
               <p class="contact-label">WhatsApp</p>
-          <a href="https://wa.me/573000000000" target="_blank">Escríbenos directo</a>
+              <a href="https://wa.me/573123287441" target="_blank" rel="noopener">Escríbenos directo</a>
             </div>
           </div>
           <div class="contact-item">
             <span class="contact-icon">🌐</span>
             <div>
               <p class="contact-label">Web</p>
-              <a href="https://logisoftweb.com">logisoftweb.com</a>
+              <a href="https://logisoft-web.com" target="_blank" rel="noopener">logisoft-web.com</a>
             </div>
           </div>
         </div>
       </div>
       <form class="contact-form" onsubmit="sendForm(event)">
         <div class="form-group">
-          <label>Nombre</label>
-          <input type="text" placeholder="Tu nombre" required/>
+          <label for="f-nombre">Nombre</label>
+          <input id="f-nombre" type="text" placeholder="Tu nombre" required/>
         </div>
         <div class="form-group">
-          <label>Email</label>
-          <input type="email" placeholder="tu@email.com" required/>
+          <label for="f-email">Email</label>
+          <input id="f-email" type="email" placeholder="tu@email.com" required/>
         </div>
         <div class="form-group">
-          <label>Tipo de proyecto</label>
-          <select>
+          <label for="f-tipo">Tipo de proyecto</label>
+          <select id="f-tipo">
             <option>Sistema de gestión</option>
             <option>Punto de venta (POS)</option>
             <option>Tienda online</option>
@@ -352,13 +316,51 @@
           </select>
         </div>
         <div class="form-group">
-          <label>Cuéntanos tu idea</label>
-          <textarea rows="4" placeholder="Describe brevemente lo que necesitas..."></textarea>
+          <label for="f-idea">Cuéntanos tu idea</label>
+          <textarea id="f-idea" rows="4" placeholder="Describe brevemente lo que necesitas..."></textarea>
         </div>
         <button type="submit" class="btn-primary btn-full">Enviar mensaje →</button>
         <p class="form-note">Te respondemos en menos de 24 horas.</p>
-        <p class="form-privacy">Al enviar este formulario, aceptas el tratamiento de tus datos personales conforme a nuestra <a href="#" class="privacy-link">Política de Privacidad</a>.</p>
+        <p class="form-privacy">
+          Toda la información compartida está protegida por nuestra
+          <a href="#politica-privacidad" class="privacy-link">Cláusula de Confidencialidad</a>.
+          Al enviar aceptas el tratamiento de tus datos conforme a dicha política.
+        </p>
       </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── POLÍTICA DE PRIVACIDAD ────────────────────────────────────────────── -->
+<section class="section section-dark" id="politica-privacidad">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Legal</div>
+      <h2 class="section-title">Cláusula de Confidencialidad<br/>y Protección de Datos</h2>
+    </div>
+    <div class="privacy-content">
+      <div class="privacy-block">
+        <h3>1. Compromiso de Confidencialidad</h3>
+        <p>LogiSoft-Web se compromete a mantener la más estricta reserva sobre toda la información, ideas de negocio, bases de datos, procesos operativos y estrategias comerciales que el Cliente proporcione a través del formulario de contacto o durante las fases de diagnóstico y desarrollo del proyecto.</p>
+      </div>
+      <div class="privacy-block">
+        <h3>2. Uso de la Información</h3>
+        <p>La información suministrada por el Cliente será utilizada exclusivamente para:</p>
+        <ul>
+          <li>Realizar el diagnóstico técnico y la valoración del software a medida solicitado.</li>
+          <li>Desarrollar, probar y desplegar la solución tecnológica contratada.</li>
+          <li>Garantizar el soporte técnico y mantenimiento posterior a la entrega.</li>
+        </ul>
+      </div>
+      <div class="privacy-block">
+        <h3>3. Propiedad del Código y Datos</h3>
+        <p><strong>Datos del Cliente:</strong> El Cliente es el único propietario de la información cargada en el sistema (registros de ventas, datos de usuarios, planes de entrenamiento, etc.). LogiSoft-Web no utilizará esta información para fines distintos al servicio técnico contratado.</p>
+        <p style="margin-top:12px"><strong>Entregables:</strong> Una vez finalizado y liquidado el proyecto, el Cliente recibirá los derechos de uso sobre el software final. El código base y las librerías propias de LogiSoft-Web seguirán bajo la propiedad intelectual del desarrollador, salvo acuerdo en contrario.</p>
+      </div>
+      <div class="privacy-block">
+        <h3>4. Seguridad Técnica</h3>
+        <p>LogiSoft-Web implementa medidas de protección como hashing de contraseñas, autenticación mediante JWT y contenedores aislados (Docker) para asegurar que la información del Cliente no sea vulnerable a accesos no autorizados.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -367,14 +369,15 @@
 <footer class="footer">
   <div class="container footer-inner">
     <div class="footer-brand">
-      <span class="logo-icon">⚡</span>
-      <span class="footer-name">Logisoftweb</span>
+      <span aria-hidden="true">⚡</span>
+      <span class="footer-name">LogiSoft-Web</span>
     </div>
-    <p class="footer-copy">© 2026 Logisoftweb · Software a la medida · Todos los derechos reservados</p>
+    <p class="footer-copy">© 2026 LogiSoft-Web · Software a la medida · Todos los derechos reservados</p>
     <div class="footer-links">
       <a href="#servicios">Servicios</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
+      <a href="#politica-privacidad">Privacidad</a>
     </div>
   </div>
 </footer>
@@ -385,11 +388,12 @@
     document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
   });
 
-  // Smooth scroll
+  // Smooth scroll (excluye el logo-icon que no debe navegar)
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
-      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
     });
   });
 
@@ -400,6 +404,14 @@
   function sendForm(e) {
     e.preventDefault();
     const btn = e.target.querySelector('button[type=submit]');
+    const data = {
+      nombre: e.target.querySelector('#f-nombre').value,
+      email:  e.target.querySelector('#f-email').value,
+      tipo:   e.target.querySelector('#f-tipo').value,
+      idea:   e.target.querySelector('#f-idea').value,
+    };
+    // TODO: conectar con backend o servicio de correo (ej. EmailJS, Formspree, endpoint propio)
+    console.log('Formulario enviado:', data);
     btn.textContent = '✓ Mensaje enviado';
     btn.style.background = '#10b981';
     setTimeout(() => { btn.textContent = 'Enviar mensaje →'; btn.style.background = ''; e.target.reset(); }, 3000);
@@ -409,7 +421,7 @@
   const observer = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.project-card, .service-card, .process-step, .stack-item').forEach(el => {
+  document.querySelectorAll('.project-card, .service-card, .process-step, .stack-item, .privacy-block').forEach(el => {
     el.classList.add('fade-in');
     observer.observe(el);
   });
