@@ -450,10 +450,17 @@
     btn.disabled = true;
 
     try {
-      const res = await fetch('/contacto', {
+      const res = await fetch('https://formspree.io/f/xzzbbwgw', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          nombre: data.nombre,
+          email:  data.email,
+          tipo:   data.tipo,
+          idea:   data.idea,
+          _replyto: data.email,
+          _subject: `Nuevo proyecto: ${data.tipo}`,
+        }),
       });
 
       if (res.ok) {
