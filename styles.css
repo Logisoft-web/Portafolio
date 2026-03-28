@@ -27,6 +27,7 @@ a:hover { text-decoration: underline; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
 .logo-icon { font-size: 22px; pointer-events: none; cursor: default; }
 .logo-text { background: linear-gradient(135deg, var(--indigo), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 900; letter-spacing: -.5px; text-decoration: none; }
+.logo-text:hover { text-decoration: none; }
 
 /* Hero logo */
 .hero-logo-wrap { margin-bottom: 28px; }
