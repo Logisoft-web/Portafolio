@@ -23,7 +23,7 @@ body.light {
   --border:  #e2e8f0;
   --text:    #0f172a;
   --muted:   #475569;
-  --dim:     #94a3b8;
+  --dim:     #64748b;
 }
 body.light .hero-bg {
   background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,.10) 0%, transparent 70%),
@@ -35,6 +35,41 @@ body.light .process-step { background: var(--surface2); }
 body.light .stack-img-invert { filter: invert(0); }
 body.light .modal-box { background: var(--surface); }
 body.light .modal-item { background: var(--surface2); }
+
+/* Navbar logo texto en claro */
+body.light .logo-white { color: #1e293b; }
+body.light .logo-blue { color: #2563eb; }
+
+/* Hero logo en claro */
+body.light .hero-logo { filter: drop-shadow(0 4px 16px rgba(99,102,241,.2)); }
+
+/* Badges y tags — texto legible en claro */
+body.light .hero-badge { color: #4338ca; background: rgba(99,102,241,.1); border-color: rgba(99,102,241,.25); }
+body.light .section-tag { color: #4338ca; background: rgba(99,102,241,.1); border-color: rgba(99,102,241,.25); }
+body.light .modal-tag { color: #4338ca; background: rgba(99,102,241,.1); border-color: rgba(99,102,241,.25); }
+
+/* Project features chips */
+body.light .project-features span { color: #3730a3; background: rgba(99,102,241,.1); border-color: rgba(99,102,241,.2); }
+
+/* Botón demo */
+body.light .btn-demo { color: #3730a3; background: rgba(99,102,241,.1); border-color: rgba(99,102,241,.3); }
+body.light .btn-demo:hover { background: rgba(99,102,241,.2); color: #1e1b4b; }
+
+/* Credenciales de prueba */
+body.light .demo-credentials { background: rgba(99,102,241,.05); border-color: rgba(99,102,241,.2); }
+body.light .demo-cred-label { color: #4338ca; }
+body.light .demo-cred-row { color: var(--muted); }
+body.light .demo-cred-row code { background: #e0e7ff; color: #1d4ed8; }
+
+/* Modal close button */
+body.light .modal-close { background: rgba(0,0,0,.05); color: var(--muted); }
+body.light .modal-close:hover { background: rgba(0,0,0,.1); color: var(--text); }
+
+/* Privacy block heading */
+body.light .privacy-block h3 { color: #4338ca; }
+
+/* Footer logo en claro */
+body.light .footer-logo { opacity: 0.85; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; overflow-x: hidden; }
 a { color: var(--indigo); text-decoration: none; }
@@ -47,12 +82,19 @@ a:hover { text-decoration: underline; }
 .nav-inner { display: flex; align-items: center; gap: 32px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
 .logo-icon { font-size: 22px; pointer-events: none; cursor: default; }
-.logo-text { background: linear-gradient(135deg, var(--indigo), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 900; letter-spacing: -.5px; text-decoration: none; }
-.logo-text:hover { text-decoration: none; }
+.logo-text { font-size: 20px; font-weight: 900; letter-spacing: -.5px; }
 
 /* Hero logo */
 .hero-logo-wrap { margin-bottom: 28px; }
 .hero-logo { height: 90px; width: auto; object-fit: contain; filter: drop-shadow(0 0 32px rgba(99,102,241,.5)); }
+
+/* Nav logo */
+.nav-logo { height: 36px; width: auto; object-fit: contain; display: block; }
+.logo-link { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-link:hover { text-decoration: none; }
+.logo-text { font-size: 20px; font-weight: 900; letter-spacing: -.5px; }
+.logo-white { color: #ffffff; }
+.logo-blue { color: #3b9ede; }
 .nav-links { display: flex; gap: 28px; margin-left: auto; }
 .nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; transition: color .2s; text-decoration: none; }
 .nav-links a:hover { color: var(--text); }
@@ -225,7 +267,7 @@ a:hover { text-decoration: underline; }
 .footer { background: var(--surface); border-top: 1px solid var(--border); padding: 32px 0; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .footer-brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 18px; }
-.footer-name { background: linear-gradient(135deg, var(--indigo), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.footer-logo { height: 32px; width: auto; object-fit: contain; }
 .footer-copy { font-size: 13px; color: var(--dim); }
 .footer-links { display: flex; gap: 20px; }
 .footer-links a { font-size: 13px; color: var(--dim); text-decoration: none; }
